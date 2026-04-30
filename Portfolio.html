@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Video Editing Portfolio — EM</title>
+<meta name="description" content="Portfolio of EM — Video Editor. Showreel, case studies, contact." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#4319fd; --glass: rgba(255,255,255,0.03);
+    --max-width:1100px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#e6eef6;background:linear-gradient(180deg,#071026 0%, #071827 100%);}
+  .wrap{max-width:var(--max-width);margin:32px auto;padding:24px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;gap:12px;align-items:center}
+  .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#ff9a9a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071827}
+  h1{margin:0;font-size:1.25rem}
+  p.lead{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+  .actions{display:flex;gap:8px;align-items:center}
+  .btn{background:var(--accent);color:#071827;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#dbe9ff}
+  .hero{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:28px;align-items:start}
+  .intro{background:var(--glass);padding:20px;border-radius:12px}
+  .intro h2{margin:0 0 8px;font-size:1.05rem}
+  .metrics{display:flex;gap:12px;margin-top:12px}
+  .metric{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;text-align:center;min-width:80px}
+  .projects{margin-top:28px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .filter{background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:12px;display:flex;flex-direction:column;gap:10px}
+  .thumb{position:relative;border-radius:8px;overflow:hidden;height:150px;background:#000;display:flex;align-items:center;justify-content:center}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px}
+  .meta{display:flex;justify-content:space-between;align-items:center;font-size:0.9rem;color:var(--muted)}
+  .tags{font-size:0.8rem;color:var(--muted)}
+  footer{margin-top:36px;padding:18px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center}
+  /* modal */
+  .modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.7);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+  .modal{background:#071827;padding:18px;border-radius:12px;max-width:900px;width:100%;color:#e6eef6}
+  .modal .close{float:right;background:transparent;border:0;color:var(--muted);font-size:18px;cursor:pointer}
+  .case-grid{display:grid;grid-template-columns:1fr 320px;gap:16px}
+  .case-video{background:#000;border-radius:8px;height:320px;display:flex;align-items:center;justify-content:center;color:#fff}
+  @media (max-width:880px){
+    .hero{grid-template-columns:1fr}
+    .case-grid{grid-template-columns:1fr}
+    .intro{order:2}
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+  <header>
+    <div class="brand">
+      <div class="logo">EM</div>
+      <div>
+        <h1>Em — Video Editor</h1>
+        <p class="lead">Story-driven editing, color timing, motion graphics.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="#projects">View Work</a>
+      <a class="btn ghost" href="Resume EM.pdf" download>Download Resume</a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="intro" id="intro">
+      <h2 id="intro-title">Showreel & Selected Projects</h2>
+      <p>Specialized in narrative pacing, social cutdowns, and brand storytelling. Tools: Capcut Pro, Canva.</p>
+      <div class="metrics" aria-hidden="false">
+        <div class="metric"><strong>7+</strong><div class="tags">Years editing</div></div>
+        <div class="metric"><strong>120+</strong><div class="tags">Videos delivered</div></div>
+        <div class="metric"><strong></strong><div class="tags">Local / International Client</div></div>
+      </div>
+      <p style="margin-top:12px;color:var(--muted)">Quick pitch: I turn raw footage into concise, emotionally resonant edits that increase viewer retention and conversions.</p>
+    </div>
+
+    <aside style="display:flex;flex-direction:column;gap:12px">
+      <div style="background:var(--glass);padding:12px;border-radius:12px">
+        <strong>Showreel</strong>
+        <div style="margin-top:10px">
+          <!-- Replace with your showreel embed -->
+          <a class="btn" href="https://www.instagram.com/p/DXWik5wEry0/" target="_blank" rel="noopener">Watch Showreel</a>
+        </div>
+      </div>
+      <div style="background:var(--glass);padding:12px;border-radius:12px">
+        <strong>Contact</strong>
+        <div style="margin-top:8px;color:var(--muted)">Email: <a href="mailto:jm.ababan13@gmail.com" style="color:#cfe9ff">jm.ababan13@gmail.com</a></div>
+        <div style="margin-top:8px;color:var(--muted)">Facebook: <a href="https://web.facebook.com/jm.ababan.39/:" style="color:#cfe9ff">Em</a></div>
+        <div style="margin-top:8px;color:var(--muted)">instagram: <a href="https://www.instagram.com/em.editor1/:" style="color:#cfe9ff">em.editor1</a></div>
+        <div style="margin-top:6px;color:var(--muted)">Rates: Depends on the edit</div>
+      </div>
+    </aside>
+  </section>
+
+  <main class="projects" id="projects">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2 style="margin:0;color:#dff3ff">Selected Projects</h2>
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="filter" data-filter="all">All</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter" data-filter="short">Podcast Edit</button>
+        <button class="filter" data-filter="social">MY OWN EDIT</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <!-- Project card 1 -->
+      <article class="card" data-type="commercial" data-id="p1">
+        <div class="thumb" tabindex="0" role="button" aria-pressed="false" data-video="https://drive.google.com/file/d/1C7ZKq1pG-EV_C29mE55QyYrTiq1hIG86/view?usp=drive_link">
+          <img src="Salon.png" alt="Project 1 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Brand X — Salon</strong>
+            <span class="tags">Commercial</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+        <article class="card" data-type="commercial" data-id="p1">
+        <div class="thumb" tabindex="0" role="button" aria-pressed="false" data-video="https://drive.google.com/file/d/1yfDFDpceL4jS0txhRKxJc-RHZIL1G64p/view?usp=drive_link">
+          <img src="property.png" alt="Project 1 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Brand X — property</strong>
+            <span class="tags">Commercial</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+              <article class="card" data-type="commercial" data-id="p1">
+        <div class="thumb" tabindex="0" role="button" aria-pressed="false" data-video="https://drive.google.com/file/d/13AH2-jKRQgxBZ648YIesKyZLioY_7C4w/view?usp=drive_link">
+          <img src="" alt="Project 1 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Brand X — Carshop</strong>
+            <span class="tags">Commercial</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+
+      <!-- Project card 2 -->
+      <article class="card" data-type="short" data-id="p2">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DRMSNbNkhWJ/">
+          <img src="Dont react respond.png" alt="Project">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Podcast</strong>
+            <span class="tags">Short Form</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+        <article class="card" data-type="short" data-id="p2">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DXqRvf2kooM/">
+          <img src="Question.png" alt="Project">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Podcast</strong>
+            <span class="tags">Short Form</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+            <article class="card" data-type="short" data-id="p2">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DRxrT4BE0Jl/">
+          <img src="bcuz.png" alt="Project">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Podcast</strong>
+            <span class="tags">Short Form</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+
+      <!-- Project card 3 -->
+      <article class="card" data-type="social" data-id="p3">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DU2kKmkgIHt/">
+          <img src="Try again.png" alt="Project 3 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>My Edit</strong>
+            <span class="tags">Social</span>
+          </div>
+          <div class="meta">Role: Editor · Tools: Capcut Pro</div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem">Result: Reels reached 150k views; improved retention by 18%.</p>
+        </div>
+      </article>
+        <article class="card" data-type="social" data-id="p3">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DU1--1MgD9y/">
+          <img src="to be.png" alt="Project 3 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>My Edit</strong>
+            <span class="tags">Social</span>
+          </div>
+          <div class="meta">Role: Editor · Tools: Capcut Pro</div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem">Result:  improved retention by 18%.</p>
+        </div>
+      </article>
+        <article class="card" data-type="social" data-id="p3">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DSrXU1kAEj8/">
+          <img src="too much.png" alt="Project 3 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>My Edit</strong>
+            <span class="tags">Social</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+        </article>
+        <article class="card" data-type="social" data-id="p3">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DSMbFhcAKn4/">
+          <img src="passion.png" alt="Project 3 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>My Edit</strong>
+            <span class="tags">Social</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+        </article>
+        <article class="card" data-type="social" data-id="p3">
+        <div class="thumb" tabindex="0" role="button" data-video="https://www.instagram.com/p/DXWik5wEry0/">
+          <img src="Try again.png" alt="Project 3 thumbnail">
+          <div class="play">▶</div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>My Edit</strong>
+            <span class="tags">Social</span>
+          </div>
+          <div class="meta"></div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:0.95rem"></p>
+        </div>
+      </article>
+
+      <!-- Add more project cards as needed -->
+    </div>
+  </main>
+
+  <footer>
+    <div style="color:var(--muted)">© <strong>EM</strong> — Video Editor</div>
+    <div style="display:flex;gap:10px">
+      <a class="btn ghost" href="mailto:jm.ababan13@gmail.com">Hire me</a>
+      <a class="btn" href="https://www.linkedin.com/in/jm-ababan-744555358/?skipRedirect=true" target="_blank" rel="noopener">linkedin</a>
+    </div>
+  </footer>
+</div>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="case-title">
+    <button class="close" id="closeModal" aria-label="Close">✕</button>
+    <h3 id="case-title">Project Title</h3>
+    <div class="case-grid">
+      <div>
+        <div class="case-video" id="caseVideo">Video embed</div>
+        <h4 style="margin-top:12px">Problem</h4>
+        <p id="caseProblem" style="color:var(--muted)">Long description of the editorial challenge.</p>
+        <h4>Action</h4>
+        <p id="caseAction" style="color:var(--muted)">What you did: pacing, restructure, color, motion graphics.</p>
+        <h4>Result</h4>
+        <p id="caseResult" style="color:var(--muted)">Metrics: retention, views, conversions, festival selections.</p>
+      </div>
+      <aside style="background:rgba(255,255,255,0.02);padding:12px;border-radius:8px">
+        <strong>Role & Tools</strong>
+        <p style="color:var(--muted);margin-top:8px">Lead Editor · Capcut Pro · Canva · </p>
+        <strong style="margin-top:12px;display:block">Deliverables</strong>
+        <p style="color:var(--muted);margin-top:8px">Full edit; 30s cutdown; color grade; subtitles</p>
+        <a class="btn" id="viewFull" href="#" target="_blank" rel="noopener" style="margin-top:12px;display:inline-block">View Full Video</a>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Basic interactivity: filters, open modal with project data
+  const filters = document.querySelectorAll('.filter');
+  const cards = document.querySelectorAll('.card');
+  filters.forEach(f => f.addEventListener('click', () => {
+    const type = f.dataset.filter;
+    cards.forEach(c => {
+      c.style.display = (type === 'all' || c.dataset.type === type) ? '' : 'none';
+    });
+    filters.forEach(x => x.style.opacity = '0.6');
+    f.style.opacity = '1';
+  }));
+
+  // Modal logic
+  const modal = document.getElementById('modal');
+  const closeModal = document.getElementById('closeModal');
+  const caseVideo = document.getElementById('caseVideo');
+  const caseTitle = document.getElementById('case-title');
+  const caseProblem = document.getElementById('caseProblem');
+  const caseAction = document.getElementById('caseAction');
+  const caseResult = document.getElementById('caseResult');
+  const viewFull = document.getElementById('viewFull');
+
+  function openCase(data){
+    caseTitle.textContent = data.title;
+    caseProblem.textContent = data.problem;
+    caseAction.textContent = data.action;
+    caseResult.textContent = data.result;
+    // embed video iframe
+    caseVideo.innerHTML = '<iframe src="'+data.video+'" frameborder="0" allow="autoplay; fullscreen" style="width:100%;height:100%;border:0;border-radius:8px"></iframe>';
+    viewFull.href = data.video;
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeCase(){
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden','true');
+    caseVideo.innerHTML = 'Video embed';
+    document.body.style.overflow = '';
+  }
+  closeModal.addEventListener('click', closeCase);
+  modal.addEventListener('click', (e)=>{ if(e.target === modal) closeCase(); });
+  document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeCase(); });
+
+  // Attach click handlers to thumbs
+  document.querySelectorAll('.thumb').forEach(thumb=>{
+    thumb.addEventListener('click', ()=> {
+      const card = thumb.closest('.card');
+      const id = card.dataset.id;
+      // Example data mapping — replace with real project data or fetch from JSON
+      const dataMap = {
+        p1: {
+          title: 'Brand X — Product Spot',
+          video: thumb.dataset.video,
+          problem: 'Client needed a 30s spot that communicated product benefits quickly.',
+          action: 'Cut to a faster pace, tightened script, added motion graphics for features.',
+          result: 'Campaign CTR +32%; conversion rate improved by 12%.'
+        },
+        p2: {
+          title: 'Podcast Short Form',
+          video: thumb.dataset.video,
+          problem: 'Raw footage lacked consistent color and pacing.',
+          action: 'Reordered scenes for narrative clarity; full color grade in Capcut.',
+          result: 'Selected for 3 festivals; critics praised pacing.'
+        },
+        p3: {
+          title: 'Social Cutdowns — Travel Vlog',
+          video: thumb.dataset.video,
+          problem: 'high-retention social edits.',
+          action: 'Created 3x 30s cutdowns optimized for Reels; added punchy sound design.',
+          result: ' retention +18%.'
+        }
+      };
+      openCase(dataMap[id] || {
+        title: 'Project',
+        video: thumb.dataset.video,
+        problem: 'Problem statement',
+        action: 'Actions taken',
+        result: 'Results and metrics'
+      });
+    });
+    // keyboard accessibility
+    thumb.addEventListener('keydown', (e)=>{ if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); thumb.click(); }});
+  });
+
+  // Simple deep-link to projects
+  if(location.hash === '#projects') document.getElementById('grid').scrollIntoView({behavior:'smooth'});
+</script>
+</body>
+</html>
